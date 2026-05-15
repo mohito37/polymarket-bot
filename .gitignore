@@ -1,5 +1,79 @@
-.DS_Store
+# ── Secrets — NEVER commit these ─────────────────────────────
 .env
+.env.local
+.env.*.local
+*.pem
+*.key
+.bullpen/
+credentials.json
+
+# ── Runtime state — local-only, must not leak trade history ─
+data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
 logs/
-node_modules/
-positions.json
+*.log
+
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ── Backups ─────────────────────────────────────────────────
+*.bak
+*.backup
+*~
+*.orig
+
+# ── OS / IDE / editor junk ──────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+~$*
+
+# ── Office / personal documents (defense in depth) ─────────
+# These came from a file sync to the VPS — must never reach GitHub.
+*.docx
+*.doc
+*.DOC
+*.xlsx
+*.xls
+*.pptx
+*.ppt
+*.pdf
+*.csv
+
+# ── Unrelated subdirectories (synced into VPS by accident) ─
+CORP/
+Extras/
+Forkast/
+Kulfi/
+Montclaire/
+scripts/
+polymarket-bot/
+polymarket-copybot/
+
+# ── Misc ────────────────────────────────────────────────────
+*.swp
+*.swo
+.coverage
+htmlcov/
+.idea/
+.vscode/
